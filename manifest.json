@@ -1,9 +1,16 @@
 {
     "manifest_version": 2,
-    "name": "Youtube Shorts Blocker",
-    "description": "Entfernt den Shorts, Playables und Hype Bereich aus Youtube",
-    "version": "2.4",
-    "homepage_url": "https://github.com/Quinn1224/YoutubeShortsBlocker",
+    "name": "Youtube Cleaner",
+    "description": "Entfernt unerwünschte Bereiche wie Shorts, Playables, Werbebanner und von Youtube empfohlenen Content von der Youtube Startseite",
+    "version": "3.0",
+    "homepage_url": "https://github.com/Quinn1224/Youtube-Cleaner",
+    "icons": {
+        "16": "icons/no_shorts.png",
+        "32": "icons/no_shorts.png",
+        "48": "icons/no_shorts.png",
+        "96": "icons/no_shorts.png",
+        "128": "icons/no_shorts.png"
+    },
    
     "browser_specific_settings": {
         "gecko": {
@@ -11,7 +18,8 @@
                 "required": [
                     "none"
                 ]
-            }
+            },
+            "id" : "youtube-cleaner@local"
         }
     },
     "content_scripts": [
@@ -20,7 +28,7 @@
                 "*://*.youtube.com/*"
             ],
             "js": [
-                "blockyoutubeshorts.js"
+                "cleanYoutubeFrontpage.js"
             ],
             "run_at": "document_start"
         }
